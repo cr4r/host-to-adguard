@@ -23,6 +23,6 @@
   },
   "homepage": "https://github.com/cr4r/host-to-adguard#readme",
   "dependencies": {
-    "@adguard/hostlist-compiler": "^1.0.12"
+    "@adguard/hostlist-compiler": "^2.1.0"
   }
 }
